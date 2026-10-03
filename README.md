@@ -1,8 +1,8 @@
 # Emil Popov
 
-NOC Analyst II at NoaNet, a nonprofit open-access fiber network in Washington State. I work the 24/7 operations side of a statewide network: monitoring in Zabbix, configuring Cisco, Juniper, and Nokia equipment, and troubleshooting MPLS, DWDM, and fiber. I'm taking that operations background into AWS, working toward cloud operations and infrastructure roles.
+NOC Analyst II at NoaNet, a nonprofit open-access fiber network in Washington State. I work the 24/7 operations side of a statewide network that carries 911 circuits: monitoring in Zabbix, configuring Cisco, Juniper, and Nokia equipment, and troubleshooting MPLS, DWDM, and fiber. I'm taking that operations background into AWS, working toward cloud security and cloud operations roles.
 
-Spokane area, Washington.
+Spokane area, Washington. Open to remote.
 
 ---
 
@@ -10,10 +10,11 @@ Spokane area, Washington.
 
 | Repo | What it is | Built with |
 |---|---|---|
-| **[aws-platform](https://github.com/Snowblind019/aws-platform)** | A multi-account AWS platform built one stack at a time, each stack independently deployable and destroyable. Project 1 of 10, the foundation, is in progress | Terraform, AWS Organizations, IAM Identity Center, GitHub Actions |
-| **[AWS-Security-Projects](https://github.com/Snowblind019/AWS-Security-Projects)** | Three serverless security auditors: S3 misconfiguration scanning, security group exposure detection, and CloudTrail analysis with Athena SQL | Python, boto3, SAM, Athena |
+| **[aws-platform](https://github.com/Snowblind019/aws-platform)** | A multi-account AWS platform in Terraform, one stack per account with separate state, each deployable and destroyable on its own. Project 1 of 10, the foundation, is in progress: the AWS Organization under code, SCPs for region lock and access key denial (both tested), an organization-wide CloudTrail trail, and SSO-only access through Identity Center with MFA | Terraform, AWS Organizations, SCPs, IAM Identity Center, CloudTrail |
+| **[AWS-Security-Projects](https://github.com/Snowblind019/AWS-Security-Projects)** | Three serverless security auditors I wrote: S3 misconfiguration scanning, security group exposure detection, and CloudTrail analysis with Athena SQL | Python, boto3, SAM, Athena |
+| **[Cloud-Tools](https://github.com/Snowblind019/Cloud-Tools)** | AWS Kit, seven small Linux tools for my own AWS and Terraform work: redacting output before sharing, finding leftover lab resources, exposure checks, CloudTrail lookups, Terraform plan and IAM policy checks, and switching profiles. Built with AI: I picked the problems and decided what each tool does, Claude wrote most of the code | Python, boto3, GTK 4, moto |
 
-The plan for `aws-platform`, in build order: account foundation, multi-VPC networking with Transit Gateway and Network Firewall, a CI/CD pipeline with OIDC federation, a containerized service on ECS Fargate, IAM least privilege, secrets management, observability and auto-remediation, posture and compliance, Kubernetes (k3s at home, then EKS), and a disaster recovery drill.
+The plan for `aws-platform`, in build order: account foundation (in progress), multi-VPC networking with Transit Gateway and Network Firewall, a CI/CD pipeline with OIDC federation, a containerized service on ECS Fargate, IAM least privilege, secrets management, observability and auto-remediation, posture and compliance, Kubernetes (k3s at home, then EKS), and a disaster recovery drill.
 
 ---
 
@@ -21,7 +22,7 @@ The plan for `aws-platform`, in build order: account foundation, multi-VPC netwo
 
 The CCNA was a work requirement, and it gave me the method I use for everything since: take one subdomain at a time, build it by hand, break it, and only then move on.
 
-The AWS Security Specialty took four attempts. The first three were studying for the test, then theory without build skills, then breadth without depth. What passed it in August 2026 was rebuilding every subdomain of the blueprint by hand in AWS, then drilling practice tests to find the gaps. The Terraform Associate followed in September 2026.
+The AWS Security Specialty took four attempts. The first time I studied for the test, the second I had theory without build skills, and the third I had breadth without depth. What passed it in August 2026 was rebuilding every subdomain of the blueprint by hand in AWS, then drilling practice tests to find the gaps. The Terraform Associate followed in September 2026.
 
 | Repo | What it is |
 |---|---|
@@ -61,7 +62,7 @@ A TrueNAS build on an LSI HBA in IT mode with ZFS, KVM/QEMU virtualization, a Sy
 
 ## Working with
 
-AWS (IAM, Organizations, S3, VPC, Lambda, CloudTrail, Athena, SNS, SQS, Glue, EMR), Terraform, Python and boto3, SQL, SAM and CloudFormation, Linux, Zabbix, MPLS, DWDM.
+AWS (IAM, Organizations, IAM Identity Center, S3, VPC, Lambda, CloudTrail, Athena, SNS, SQS, Glue, EMR), Terraform, Python and boto3, Bash, SQL, SAM and CloudFormation, Git, Linux (Fedora), Zabbix, MPLS, DWDM.
 
 ---
 
