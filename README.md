@@ -10,11 +10,11 @@ Spokane area, Washington. Open to remote.
 
 | Repo | What it is | Built with |
 |---|---|---|
-| **[aws-platform](https://github.com/Snowblind019/aws-platform)** | A multi-account AWS platform in Terraform, one stack per account with separate state, each deployable and destroyable on its own. Project 1 of 10, the foundation, is in progress: the AWS Organization under code, SCPs for region lock and access key denial (both tested), an organization-wide CloudTrail trail, and SSO-only access through Identity Center with MFA | Terraform, AWS Organizations, SCPs, IAM Identity Center, CloudTrail |
+| **[aws-platform](https://github.com/Snowblind019/aws-platform)** | A multi-account AWS platform in Terraform, one stack per account with separate state, each deployable and destroyable on its own. Project 1 of 10, the foundation, is in progress: the hand-built Organization and `lab` account imported into Terraform, centralized root access so `lab` has no root credentials, SSO-only access through Identity Center with MFA and no long-lived keys anywhere, an S3 state backend with locking, three SCPs (region lock and access key denial both tested), an organization-wide CloudTrail trail, budgets and cost allocation tags, and GitHub Actions trust through OIDC with a scheduled check for leftover billable resources | Terraform, AWS Organizations, SCPs, IAM Identity Center, CloudTrail, GitHub Actions |
 | **[AWS-Security-Projects](https://github.com/Snowblind019/AWS-Security-Projects)** | Three serverless security auditors I wrote: S3 misconfiguration scanning, security group exposure detection, and CloudTrail analysis with Athena SQL | Python, boto3, SAM, Athena |
-| **[Cloud-Tools](https://github.com/Snowblind019/Cloud-Tools)** | AWS Kit, seven small Linux tools for my own AWS and Terraform work: redacting output before sharing, finding leftover lab resources, exposure checks, CloudTrail lookups, Terraform plan and IAM policy checks, and switching profiles. Built with AI: I picked the problems and decided what each tool does, Claude wrote most of the code | Python, boto3, GTK 4, moto |
+| **[Cloud-Tools](https://github.com/Snowblind019/Cloud-Tools)** | AWS Kit, fourteen tools in one app for my own AWS and Terraform work, on Linux and Windows: redacting text and screenshots before sharing, catching secrets before a commit, finding leftover lab resources, exposure and credential audits, CloudTrail lookups, drafting least-privilege policies, Terraform plan and drift checks, IAM policy and SCP checks, switching profiles, and drawing account and network maps. Built with AI: I picked the problems and decided what each tool does, Claude wrote most of the code | Python, boto3, GTK 4, moto |
 
-The plan for `aws-platform`, in build order: account foundation (in progress), multi-VPC networking with Transit Gateway and Network Firewall, a CI/CD pipeline with OIDC federation, a containerized service on ECS Fargate, IAM least privilege, secrets management, observability and auto-remediation, posture and compliance, Kubernetes (k3s at home, then EKS), and a disaster recovery drill.
+The plan for `aws-platform`, in build order: account foundation (in progress), multi-VPC networking with Transit Gateway and Network Firewall, a CI/CD pipeline with OIDC federation, a containerized service on ECS Fargate, IAM least privilege, secrets management, observability and auto-remediation, posture and compliance with Security Hub, GuardDuty, Config, and Prowler, Kubernetes (k3s at home, then EKS), and a failover drill to a second region.
 
 ---
 
@@ -60,9 +60,15 @@ A TrueNAS build on an LSI HBA in IT mode with ZFS, KVM/QEMU virtualization, a Sy
 
 ---
 
+## Outside of cloud
+
+**[Mikra](https://github.com/Snowblind019/Mikra)** is an app for learning Biblical Hebrew by reading the Hebrew Old Testament next to the KJV or the Romanian Cornilescu Bible. Hovering a word lights up its match on the other side, and clicking a Hebrew word shows its meaning, pronunciation, root, and every verse it appears in. It also has flashcards, a grammar course, and alphabet and typing practice, works in English or Romanian, and runs on desktop and Android.
+
+---
+
 ## Working with
 
-AWS (IAM, Organizations, IAM Identity Center, S3, VPC, Lambda, CloudTrail, Athena, SNS, SQS, Glue, EMR), Terraform, Python and boto3, Bash, SQL, SAM and CloudFormation, Git, Linux (Fedora), Zabbix, MPLS, DWDM.
+AWS (IAM, Organizations, IAM Identity Center, S3, VPC, Lambda, CloudTrail, Athena, SNS, SQS, Glue, EMR, Budgets), Terraform, GitHub Actions, Python and boto3, Bash, SQL, SAM and CloudFormation, Git, Linux (Fedora), Zabbix, MPLS, DWDM.
 
 ---
 
