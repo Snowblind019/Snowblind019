@@ -64,6 +64,8 @@ A TrueNAS build on an LSI HBA in IT mode with ZFS, KVM/QEMU virtualization, a Sy
 
 **[Mikra](https://github.com/Snowblind019/Mikra)** is an app for learning Biblical Hebrew by reading the Hebrew Old Testament next to the KJV or the Romanian Cornilescu Bible. Hovering a word lights up its match on the other side, and clicking a Hebrew word shows its meaning, pronunciation, root, and every verse it appears in. It also has flashcards, a grammar course, and alphabet and typing practice, works in English or Romanian, and runs on desktop and Android.
 
+**[Shell-Hub](https://github.com/Snowblind019/Shell-Hub)** switches between Hyprland desktop shells and dotfiles on Fedora without logging out. One installer sets them up, and one settings window changes their options, keybinds, and wallpapers. It covers about 60 shells, dotfiles, and tools made by other people, all credited, and it downloads the shells from their authors' own repositories at a fixed commit, then patches them locally to run on Fedora. It can also add Niri features to any shell, like per-monitor workspaces and an overview with live windows. It's a work in progress, for Fedora 45 and Hyprland 0.57 only. Built with AI, the same way as Cloud-Tools.
+
 ---
 
 ## Working with
