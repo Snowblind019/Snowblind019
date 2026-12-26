@@ -15,8 +15,6 @@ Spokane area, Washington. Open to remote.
 | **[AWS-Security-Projects](https://github.com/Snowblind019/AWS-Security-Projects)** | Three serverless security auditors I wrote: S3 misconfiguration scanning, security group exposure detection, and CloudTrail analysis with Athena SQL | Python, boto3, SAM, Athena |
 | **[Cloud-Tools](https://github.com/Snowblind019/Cloud-Tools)** | AWS Kit, fourteen tools in one app for my own AWS and Terraform work, on Linux and Windows: redacting text and screenshots before sharing, catching secrets before a commit, finding leftover lab resources, exposure and credential audits, CloudTrail lookups, drafting least-privilege policies, Terraform plan and drift checks, IAM policy and SCP checks, switching profiles, and drawing account and network maps. Built with AI: I picked the problems and decided what each tool does, Claude wrote most of the code | Python, boto3, GTK 4, moto |
 
-The plan for `aws-platform`, in build order: account foundation (in progress), multi-VPC networking with Transit Gateway and Network Firewall, a CI/CD pipeline with OIDC federation, a containerized service on ECS Fargate, IAM least privilege, secrets management, observability and auto-remediation, posture and compliance with Security Hub, GuardDuty, Config, and Prowler, Kubernetes (k3s at home, then EKS), and a failover drill to a second region.
-
 ---
 
 ## Study journey
@@ -31,8 +29,6 @@ The AWS Security Specialty took four attempts. The first time I studied for the 
 | **[AWS-Security-Specialty-The-Long-Road](https://github.com/Snowblind019/AWS-Security-Specialty-The-Long-Road)** | The full record, from zero AWS knowledge to passing SCS-C03: the method, the labs, and the tools |
 | **[AWS-Journeys-Edge](https://github.com/Snowblind019/AWS-Journeys-Edge)** | Hands-on labs for every subdomain of the SCS-C03 blueprint: diagrams, CLI walkthroughs, deployment gotchas, and checkpoint questions |
 | **[Terraform-Foundry](https://github.com/Snowblind019/Terraform-Foundry)** | Labs and notes from studying for the Terraform Associate (004) |
-
-**Next:** AWS Certified CloudOps Engineer Associate (SOA-C03), after the first stretch of `aws-platform`.
 
 ---
 
